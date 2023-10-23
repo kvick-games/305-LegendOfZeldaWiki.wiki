@@ -19,3 +19,7 @@ Enemy1
  -Scripts
 
  -Materials
+
+# Naming Conventions -
+P_ - Prefab
+TB_ - Testbed
