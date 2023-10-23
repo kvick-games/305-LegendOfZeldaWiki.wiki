@@ -1,4 +1,4 @@
-## Project Organization -
+# Project Organization -
 
 Organize folders based on context
 
