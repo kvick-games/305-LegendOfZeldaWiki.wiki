@@ -1,6 +1,6 @@
 # Project Organization -
 
-Organize folders based on context
+**Organize folders based on context**
 
 Example:
 
