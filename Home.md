@@ -4,18 +4,18 @@
 
 Example:
 
-`Player`
+Player
 
- `-Sprites`
+ -Sprites
 
- `-Scripts`
+ -Scripts
 
- `-Materials`
+ -Materials
 
-`Enemy1`
+Enemy1
 
- `-Sprites`
+ -Sprites
 
- `-Scripts`
+ -Scripts
 
- `-Materials`
+ -Materials
