@@ -1,5 +1,6 @@
 # How to make a new scene work<br>
 Add P_GameManager to scene
+Add P_Player to scene
 
 # Project Organization -
 
