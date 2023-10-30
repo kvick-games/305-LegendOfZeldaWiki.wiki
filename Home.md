@@ -24,8 +24,8 @@ Enemy1
 P_ - Prefab<br>
 TB_ - Testbed
 
-# Scripting Conventions -
-prefab variables p_
+# Scripting Conventions -<br>
+prefab variables p_<br>
 Example: p_projectile
 
 
