@@ -23,3 +23,10 @@ Enemy1
 # Naming Conventions -
 P_ - Prefab<br>
 TB_ - Testbed
+
+# Scripting Conventions -
+prefab variables p_
+Example: p_projectile
+
+
+
