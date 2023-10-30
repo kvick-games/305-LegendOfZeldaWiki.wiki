@@ -1,3 +1,6 @@
+# How to make a new scene work<br>
+Add P_GameManager to scene
+
 # Project Organization -
 
 **Organize folders based on context**
